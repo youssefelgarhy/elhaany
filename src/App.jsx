@@ -1,13 +1,14 @@
 
 import { useState } from 'react'
 import './App.css'
-const [washPackage, setWashPackage] = useState('Exterior Foam Wash')
-const [washPromo, setWashPromo] = useState(false)
 
 function App() {
   const [activeTab, setActiveTab] = useState('Home')
 const [towDestination, setTowDestination] = useState('SEAT Service Center')
 const [towSubmitted, setTowSubmitted] = useState(false)
+const [washPackage, setWashPackage] = useState('Exterior Foam Wash')
+const [washPromo, setWashPromo] = useState(false)
+
   return (
     <div className="app">
       <header className="topbar">
